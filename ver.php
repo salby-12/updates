@@ -1,18 +1,25 @@
-{
-  "appstore_url": "https://play.google.com/store/apps/details?id=com.dts.freefireth",
-  "billboard_msg": "",
-  "cdn_url": "https://dl.cdn.freefiremobile.com/live/ABHotUpdates/",
-  "client_ip": "",
-  "code": 0,
-  "country_code": "ME",
-  "force_to_restart_app": false,
-  "gdpr_version": 2,
-  "is_firewall_open": false,
-  "is_review_server": false,
-  "is_server_open": true,
-  "maintenance_announcement": "",
-  "maintenance_region": "",
-  "remote_option_version": "",
-  "remote_version": "1.94.18",
-  "server_url": "https://loginbp.ppmainecoonghj.com/"
+{ 
+  "code": 0, 
+  "is_server_open": true, 
+  "is_firewall_open": false, 
+  "billboard_msg": "", 
+  "remote_version": "1.94.1", 
+  "remote_option_version": "1.0.31", 
+  "cdn_url": "https://dl.cdn.freefiremobile.com/live/ABHotUpdates/", 
+  "server_url": "https://loginbp.ppmainecoonghj.com/", 
+  "is_review_server": false, 
+  "appstore_url": "https://discord.gg/privateproject", 
+  "force_to_restart_app": false, 
+  "country_code": "BR", 
+  "gdpr_version": 2, 
+  "client_ip": "102.52.96.115", 
+  "maintenance_announcement": "", 
+  "maintenance_region": "", 
+  "query_params": {
+    "appstore": "googleplay", 
+    "device": "android", 
+    "lang": "en", 
+    "region": "DEFAULT", 
+    "version": "1.94.1" 
+  }   
 }
