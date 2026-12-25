@@ -3,7 +3,7 @@
   "is_server_open": true, 
   "is_firewall_open": false, 
   "billboard_msg": "", 
-  "remote_version": "1.94.1", 
+  "remote_version": "1.94.18", 
   "remote_option_version": "1.0.31", 
   "cdn_url": "https://dl.cdn.freefiremobile.com/live/ABHotUpdates/", 
   "server_url": "https://loginbp.ppmainecoonghj.com/", 
@@ -20,6 +20,6 @@
     "device": "android", 
     "lang": "en", 
     "region": "DEFAULT", 
-    "version": "1.94.1" 
+    "version": "1.94.8" 
   }   
 }
